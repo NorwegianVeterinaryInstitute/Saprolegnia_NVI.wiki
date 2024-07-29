@@ -1,4 +1,4 @@
-- [ Saprolegnia at NVI ](./sapro_team)
+- [ Saprolegnia at NVI ](./sapro_team.md)
 
 # Saprolegnia projects
 
