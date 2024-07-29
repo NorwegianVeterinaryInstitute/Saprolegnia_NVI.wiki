@@ -1,5 +1,3 @@
-# Who we are
-
 - [ Saprolegnia at NVI ](./sapro_team)
 
 # Saprolegnia projects
