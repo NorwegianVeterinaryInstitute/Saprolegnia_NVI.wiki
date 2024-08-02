@@ -1,6 +1,7 @@
-- [ Saprolegnia at NVI ](./sapro_team.md)
+# About us 
+- [Saprolegnia at NVI ](./sapro_team)
 
 # Saprolegnia projects
 
 
-- [ Pilot Project Description - start 2023 ](./2023_pilot_project.md)
+- [ Pilot Project Description - start 2023 ](./2023_pilot_project)
